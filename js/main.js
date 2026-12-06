@@ -1,4 +1,4 @@
-/* Ellis Construction LLC — site behavior (no dependencies) */
+/* Ellis Home Improvement LLC — site behavior (no dependencies) */
 (function () {
   'use strict';
   var root = document.documentElement;

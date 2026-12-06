@@ -1,6 +1,6 @@
-# Ellis Construction LLC — Website
+# Ellis Home Improvement LLC — Website
 
-Static one-page site for Ellis Construction LLC, hosted on GitHub Pages. No build step.
+Static one-page site for Ellis Home Improvement LLC, hosted on GitHub Pages. No build step.
 
 ```
 index.html        page markup (all sections)
